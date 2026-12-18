@@ -4,14 +4,21 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/xuy562518-lab/robot-bread/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/xuy562518-lab/robot-bread/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A tiny flour-dusted kitchen robot proudly lifting a hilariously lopsided sourdough loaf bigger than itself. Square 1024x1024 picture: robot-bread.png.
+Proud Little Baker: one square picture of a tiny kitchen robot,
+dusted in flour from its crooked chef hat to its feet, proudly
+lifting a sourdough loaf that is bigger than the robot itself.
+The loaf leans at a funny angle, puffy on one side and squashed
+on the other, with a heart-shaped puff of steam rising from it.
+The robot beams, unaware anything is wrong. That is the joke.
 
-![A friendly robot trying to bake bread](robot-bread.png)
+The artwork is robot-bread.png, 1024 by 1024 pixels.
+
+![Proud Little Baker](robot-bread.png)
 
 ## Run it
 
 ```sh
-open robot-bread.png
+deno run main.ts
 ```
 
 ---
